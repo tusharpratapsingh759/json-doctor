@@ -241,3 +241,11 @@ Run this focused workflow when you need to explore an array index. The command p
 ```sh
 json-doctor keys records.json
 ```
+
+## 31. Check before committing config
+
+Run this focused workflow when you need to check before committing config. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check config.json
+```
