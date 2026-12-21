@@ -17,3 +17,11 @@ Run this focused workflow when you need to print readable json. The command prin
 ```sh
 json-doctor format package.json
 ```
+
+## 03. Explore top-level fields
+
+Run this focused workflow when you need to explore top-level fields. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys package.json
+```
