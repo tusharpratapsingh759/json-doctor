@@ -105,3 +105,11 @@ Run this focused workflow when you need to find a syntax error. The command prin
 ```sh
 json-doctor check broken.json
 ```
+
+## 14. Handle a missing file
+
+Run this focused workflow when you need to handle a missing file. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check missing.json
+```
