@@ -97,3 +97,11 @@ Run this focused workflow when you need to format an api response. The command p
 ```sh
 json-doctor format response.json
 ```
+
+## 13. Find a syntax error
+
+Run this focused workflow when you need to find a syntax error. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check broken.json
+```
