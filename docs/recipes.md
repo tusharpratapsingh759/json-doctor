@@ -161,3 +161,11 @@ Run this focused workflow when you need to review nested arrays. The command pri
 ```sh
 json-doctor keys records.json
 ```
+
+## 21. Check booleans and numbers
+
+Run this focused workflow when you need to check booleans and numbers. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys settings.json
+```
