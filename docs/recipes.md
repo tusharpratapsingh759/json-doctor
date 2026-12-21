@@ -25,3 +25,11 @@ Run this focused workflow when you need to explore top-level fields. The command
 ```sh
 json-doctor keys package.json
 ```
+
+## 04. Inspect nested paths
+
+Run this focused workflow when you need to inspect nested paths. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys package.json
+```
