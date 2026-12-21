@@ -137,3 +137,11 @@ Run this focused workflow when you need to inspect a root array. The command pri
 ```sh
 json-doctor keys records.json
 ```
+
+## 18. Inspect a root object
+
+Run this focused workflow when you need to inspect a root object. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys package.json
+```
