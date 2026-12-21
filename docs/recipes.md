@@ -41,3 +41,11 @@ Run this focused workflow when you need to review array entries. The command pri
 ```sh
 json-doctor keys package.json
 ```
+
+## 06. Preserve the source file
+
+Run this focused workflow when you need to preserve the source file. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor format package.json > package.pretty.json
+```
