@@ -73,3 +73,11 @@ Run this focused workflow when you need to read structural value types. The comm
 ```sh
 json-doctor keys config.json
 ```
+
+## 10. Check a generated API response
+
+Run this focused workflow when you need to check a generated api response. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check response.json
+```
