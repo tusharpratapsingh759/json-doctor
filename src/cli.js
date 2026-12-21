@@ -1,0 +1,3 @@
+#!/usr/bin/env node
+import {readJson,formatJson,listPaths} from './doctor.js';
+const [cmd,file,...rest]=process.argv.slice(2);if(!cmd||cmd==='help'){console.log('JSON Doctor\nCommands: check <file>, format <file>, keys <file>');process.exit(0);}try{if(!file||rest.length)throw Error('Usage: json-doctor '+cmd+' <file>');const data=readJson(file);if(cmd==='check')console.log('Valid JSON: '+file);else if(cmd==='format')process.stdout.write(formatJson(data)+'\n');else if(cmd==='keys')for(const item of listPaths(data))console.log(item.path+'  '+item.type);else throw Error('Unknown command: '+cmd);}catch(e){console.error('Error: '+e.message);process.exitCode=1;}
