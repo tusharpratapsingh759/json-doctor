@@ -346,3 +346,11 @@ Run this focused workflow when you need to inspect objects and arrays together. 
 ```sh
 json-doctor keys data.json
 ```
+
+## 44. Keep input under version control
+
+Run this focused workflow when you need to keep input under version control. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check config.json
+```
