@@ -169,3 +169,11 @@ Run this focused workflow when you need to check booleans and numbers. The comma
 ```sh
 json-doctor keys settings.json
 ```
+
+## 22. Keep Unicode text intact
+
+Run this focused workflow when you need to keep unicode text intact. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor format messages.json
+```
