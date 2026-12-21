@@ -89,3 +89,11 @@ Run this focused workflow when you need to inspect a response shape. The command
 ```sh
 json-doctor keys response.json
 ```
+
+## 12. Format an API response
+
+Run this focused workflow when you need to format an api response. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor format response.json
+```
