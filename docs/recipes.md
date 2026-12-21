@@ -121,3 +121,11 @@ Run this focused workflow when you need to use the explicit check command. The c
 ```sh
 json-doctor check package.json
 ```
+
+## 16. Print help
+
+Run this focused workflow when you need to print help. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor help
+```
