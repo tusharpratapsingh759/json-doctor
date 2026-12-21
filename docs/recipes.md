@@ -281,3 +281,11 @@ Run this focused workflow when you need to validate generated metadata. The comm
 ```sh
 json-doctor check metadata.json
 ```
+
+## 36. Format metadata for review
+
+Run this focused workflow when you need to format metadata for review. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor format metadata.json
+```
