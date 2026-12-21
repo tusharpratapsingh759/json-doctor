@@ -249,3 +249,11 @@ Run this focused workflow when you need to check before committing config. The c
 ```sh
 json-doctor check config.json
 ```
+
+## 32. Review nested object names
+
+Run this focused workflow when you need to review nested object names. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys package.json
+```
