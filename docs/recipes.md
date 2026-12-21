@@ -1,3 +1,11 @@
 # Usage recipes
 
 Focused examples for common json doctor workflows.
+
+## 01. Validate the package manifest
+
+Run this focused workflow when you need to validate the package manifest. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check package.json
+```
