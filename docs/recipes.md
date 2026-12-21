@@ -338,3 +338,11 @@ Run this focused workflow when you need to separate validation and formatting. T
 json-doctor check package.json
 json-doctor format package.json
 ```
+
+## 43. Inspect objects and arrays together
+
+Run this focused workflow when you need to inspect objects and arrays together. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys data.json
+```
