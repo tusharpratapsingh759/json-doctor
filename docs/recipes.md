@@ -273,3 +273,11 @@ Run this focused workflow when you need to redirect structure output. The comman
 ```sh
 json-doctor keys package.json > structure.txt
 ```
+
+## 35. Validate generated metadata
+
+Run this focused workflow when you need to validate generated metadata. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check metadata.json
+```
