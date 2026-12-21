@@ -305,3 +305,11 @@ Run this focused workflow when you need to keep the tool offline. The command pr
 ```sh
 json-doctor check package.json
 ```
+
+## 39. Use JSON Doctor in a script
+
+Run this focused workflow when you need to use json doctor in a script. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check settings.json
+```
