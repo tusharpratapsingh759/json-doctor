@@ -209,3 +209,11 @@ Run this focused workflow when you need to use shell quotes for paths. The comma
 ```sh
 json-doctor check "release config.json"
 ```
+
+## 27. Report parser errors clearly
+
+Run this focused workflow when you need to report parser errors clearly. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check broken.json
+```
