@@ -329,3 +329,12 @@ Run this focused workflow when you need to review paths from the root marker. Th
 ```sh
 json-doctor keys package.json
 ```
+
+## 42. Separate validation and formatting
+
+Run this focused workflow when you need to separate validation and formatting. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check package.json
+json-doctor format package.json
+```
