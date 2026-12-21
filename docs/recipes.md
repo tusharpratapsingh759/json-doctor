@@ -9,3 +9,11 @@ Run this focused workflow when you need to validate the package manifest. The co
 ```sh
 json-doctor check package.json
 ```
+
+## 02. Print readable JSON
+
+Run this focused workflow when you need to print readable json. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor format package.json
+```
