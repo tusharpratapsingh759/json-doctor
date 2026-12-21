@@ -201,3 +201,11 @@ Run this focused workflow when you need to inspect an environment config. The co
 ```sh
 json-doctor keys settings.json
 ```
+
+## 26. Use shell quotes for paths
+
+Run this focused workflow when you need to use shell quotes for paths. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check "release config.json"
+```
