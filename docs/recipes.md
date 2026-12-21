@@ -153,3 +153,11 @@ Run this focused workflow when you need to review null values. The command print
 ```sh
 json-doctor keys config.json
 ```
+
+## 20. Review nested arrays
+
+Run this focused workflow when you need to review nested arrays. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys records.json
+```
