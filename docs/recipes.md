@@ -177,3 +177,11 @@ Run this focused workflow when you need to keep unicode text intact. The command
 ```sh
 json-doctor format messages.json
 ```
+
+## 23. Capture validation output
+
+Run this focused workflow when you need to capture validation output. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check package.json > check.txt
+```
