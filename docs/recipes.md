@@ -321,3 +321,11 @@ Run this focused workflow when you need to check one file at a time. The command
 ```sh
 json-doctor check package.json
 ```
+
+## 41. Review paths from the root marker
+
+Run this focused workflow when you need to review paths from the root marker. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys package.json
+```
