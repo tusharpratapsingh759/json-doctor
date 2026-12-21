@@ -57,3 +57,11 @@ Run this focused workflow when you need to check a configuration before use. The
 ```sh
 json-doctor check config.json
 ```
+
+## 08. Format a separate copy
+
+Run this focused workflow when you need to format a separate copy. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor format config.json > config.formatted.json
+```
