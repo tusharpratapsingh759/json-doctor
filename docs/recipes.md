@@ -113,3 +113,11 @@ Run this focused workflow when you need to handle a missing file. The command pr
 ```sh
 json-doctor check missing.json
 ```
+
+## 15. Use the explicit check command
+
+Run this focused workflow when you need to use the explicit check command. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check package.json
+```
