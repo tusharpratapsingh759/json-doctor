@@ -297,3 +297,11 @@ Run this focused workflow when you need to inspect the data model. The command p
 ```sh
 json-doctor keys model.json
 ```
+
+## 38. Keep the tool offline
+
+Run this focused workflow when you need to keep the tool offline. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check package.json
+```
