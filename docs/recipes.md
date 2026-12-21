@@ -185,3 +185,11 @@ Run this focused workflow when you need to capture validation output. The comman
 ```sh
 json-doctor check package.json > check.txt
 ```
+
+## 24. Keep formatted output distinct
+
+Run this focused workflow when you need to keep formatted output distinct. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor format package.json > package.pretty.json
+```
