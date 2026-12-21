@@ -33,3 +33,11 @@ Run this focused workflow when you need to inspect nested paths. The command pri
 ```sh
 json-doctor keys package.json
 ```
+
+## 05. Review array entries
+
+Run this focused workflow when you need to review array entries. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys package.json
+```
