@@ -65,3 +65,11 @@ Run this focused workflow when you need to format a separate copy. The command p
 ```sh
 json-doctor format config.json > config.formatted.json
 ```
+
+## 09. Read structural value types
+
+Run this focused workflow when you need to read structural value types. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys config.json
+```
