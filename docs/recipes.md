@@ -193,3 +193,11 @@ Run this focused workflow when you need to keep formatted output distinct. The c
 ```sh
 json-doctor format package.json > package.pretty.json
 ```
+
+## 25. Inspect an environment config
+
+Run this focused workflow when you need to inspect an environment config. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys settings.json
+```
