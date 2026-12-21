@@ -257,3 +257,11 @@ Run this focused workflow when you need to review nested object names. The comma
 ```sh
 json-doctor keys package.json
 ```
+
+## 33. Inspect a small JSON fixture
+
+Run this focused workflow when you need to inspect a small json fixture. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys example.json
+```
