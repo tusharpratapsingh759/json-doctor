@@ -145,3 +145,11 @@ Run this focused workflow when you need to inspect a root object. The command pr
 ```sh
 json-doctor keys package.json
 ```
+
+## 19. Review null values
+
+Run this focused workflow when you need to review null values. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys config.json
+```
