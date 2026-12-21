@@ -129,3 +129,11 @@ Run this focused workflow when you need to print help. The command prints its re
 ```sh
 json-doctor help
 ```
+
+## 17. Inspect a root array
+
+Run this focused workflow when you need to inspect a root array. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys records.json
+```
