@@ -265,3 +265,11 @@ Run this focused workflow when you need to inspect a small json fixture. The com
 ```sh
 json-doctor keys example.json
 ```
+
+## 34. Redirect structure output
+
+Run this focused workflow when you need to redirect structure output. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys package.json > structure.txt
+```
