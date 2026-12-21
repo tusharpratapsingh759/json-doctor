@@ -217,3 +217,11 @@ Run this focused workflow when you need to report parser errors clearly. The com
 ```sh
 json-doctor check broken.json
 ```
+
+## 28. Run from the project folder
+
+Run this focused workflow when you need to run from the project folder. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+npm start -- check package.json
+```
