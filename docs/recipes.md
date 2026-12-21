@@ -233,3 +233,11 @@ Run this focused workflow when you need to format without changing input. The co
 ```sh
 json-doctor format package.json
 ```
+
+## 30. Explore an array index
+
+Run this focused workflow when you need to explore an array index. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys records.json
+```
