@@ -49,3 +49,11 @@ Run this focused workflow when you need to preserve the source file. The command
 ```sh
 json-doctor format package.json > package.pretty.json
 ```
+
+## 07. Check a configuration before use
+
+Run this focused workflow when you need to check a configuration before use. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check config.json
+```
