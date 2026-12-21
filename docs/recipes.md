@@ -289,3 +289,11 @@ Run this focused workflow when you need to format metadata for review. The comma
 ```sh
 json-doctor format metadata.json
 ```
+
+## 37. Inspect the data model
+
+Run this focused workflow when you need to inspect the data model. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys model.json
+```
