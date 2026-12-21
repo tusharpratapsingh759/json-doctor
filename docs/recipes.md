@@ -225,3 +225,11 @@ Run this focused workflow when you need to run from the project folder. The comm
 ```sh
 npm start -- check package.json
 ```
+
+## 29. Format without changing input
+
+Run this focused workflow when you need to format without changing input. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor format package.json
+```
