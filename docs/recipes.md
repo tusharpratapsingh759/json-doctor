@@ -313,3 +313,11 @@ Run this focused workflow when you need to use json doctor in a script. The comm
 ```sh
 json-doctor check settings.json
 ```
+
+## 40. Check one file at a time
+
+Run this focused workflow when you need to check one file at a time. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor check package.json
+```
