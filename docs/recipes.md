@@ -81,3 +81,11 @@ Run this focused workflow when you need to check a generated api response. The c
 ```sh
 json-doctor check response.json
 ```
+
+## 11. Inspect a response shape
+
+Run this focused workflow when you need to inspect a response shape. The command prints its result to the terminal and leaves your source data in place.
+
+```sh
+json-doctor keys response.json
+```
